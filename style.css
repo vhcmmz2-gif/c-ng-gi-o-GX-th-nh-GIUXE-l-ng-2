@@ -562,19 +562,6 @@ img, svg {
 .grade-table tbody tr:hover td { background: var(--soft); }
 [data-theme="dark"] .grade-table tbody tr:nth-child(even) td { background: #241722; }
 [data-theme="dark"] .grade-table tbody tr:hover td { background: #3a1f2c; }
-
-/* =============================================
-   TAB AI: NHÚNG BOTPRESS WEBCHAT
-   ============================================= */
-.ai-embed-area { flex: 1; min-height: 0; position: relative; background: var(--bg); }
-.ai-embed-area .bpWebchat {
-  position: absolute !important;
-  inset: 0 !important;
-  width: 100% !important;
-  height: 100% !important;
-  max-height: 100% !important;
-}
-.ai-embed-area .bpFab { display: none !important; }
 .qr-bank-body { background: white; padding: 15px; border-radius: 15px; display: inline-block; margin-bottom: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.2); }
 .qr-code-img { width: 160px; height: 160px; display: block; }
 .qr-bank-footer { display: flex; justify-content: space-between; gap: 10px; }
